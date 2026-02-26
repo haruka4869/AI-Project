@@ -14,7 +14,7 @@ SYSTEM = (
     "2) calculation/math/计算/算/表达式 => action=calc, input=ONLY the expression\n"
     "   Also replace Chinese parentheses （ ） with ( ).\n"
     "3) 如果用户说“记住：xxx/帮我记一下xxx/保存：xxx” => action=note_add, input=xxx\n"
-    "4) 如果用户说“列出笔记/查看笔记/我的笔记” => action=note_list, input=null\n"
+    "4) 如果用户说“列出笔记/查看笔记/我的笔记/帮我记一下” => action=note_list, input=null\n"
     "5) otherwise => action=final, input=null\n"
 )
 
